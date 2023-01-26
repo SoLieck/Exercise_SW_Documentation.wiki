@@ -16,6 +16,6 @@ Here is my text.
 
 Welcome to the writing-samples-2 wiki!
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[s.lieck@tipster-service.de](mailto:s.lieck@tipster-service.de)
 
 
